@@ -1,0 +1,208 @@
+@import "tailwindcss";
+
+/*
+  Cloudy Store design system: CLOUD BLUE.
+  Deep navy shell, cloud blue and light blue accents, white text, soft glass.
+  No purple tones.
+*/
+@theme {
+  --font-sans: "Manrope", "Segoe UI Variable", "Segoe UI", system-ui, sans-serif;
+
+  /* Surfaces */
+  --color-ink: #030918;
+  --color-shell: #06132b;
+  --color-sidebar: #050f24;
+  --color-surface: #0a1d3e;
+  --color-elevated: #0d254c;
+  --color-hover: #123163;
+
+  /* Borders */
+  --color-line: #16386c;
+  --color-line-strong: #1f4b8c;
+  --color-line-soft: #0e2750;
+
+  /* Brand: cloud blue, light blue, cyan */
+  --color-cloud: #3b82f6;
+  --color-cloud-deep: #1d4ed8;
+  --color-cloud-soft: #93c5fd;
+  --color-primary: #2563eb;
+  --color-primary-line: #7db4ff;
+  --color-primary-dim: #1b4291;
+  --color-sky: #38bdf8;
+  --color-sky-soft: #bae6fd;
+
+  /* Text */
+  --color-text: #eef5ff;
+  --color-muted: #a5bfe6;
+  --color-dim: #8aa8d6;
+  --color-faint: #bcd2f2;
+
+  /* Semantic */
+  --color-danger: #f87171;
+  --color-success: #34d399;
+  --color-warning: #fbbf24;
+
+  --radius-sm: 8px;
+  --radius-md: 10px;
+  --radius-lg: 12px;
+  --radius-card: 14px;
+  --radius-hero: 18px;
+
+  --shadow-card: 0 14px 30px rgba(1, 6, 20, 0.5);
+  --shadow-primary: 0 6px 22px rgba(37, 99, 235, 0.45);
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+  body {
+    margin: 0;
+    background: var(--color-ink);
+    color: var(--color-text);
+    font-family: var(--font-sans);
+    font-size: 13px;
+    -webkit-font-smoothing: antialiased;
+    overflow: hidden;
+    user-select: none;
+  }
+  button,
+  input,
+  select,
+  textarea {
+    font: inherit;
+    color: inherit;
+  }
+  button {
+    cursor: pointer;
+    transition:
+      background-color 0.18s,
+      filter 0.18s,
+      border-color 0.18s,
+      color 0.18s;
+  }
+  button:hover {
+    filter: brightness(1.1);
+  }
+  button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    filter: none;
+  }
+  input,
+  textarea {
+    user-select: text;
+  }
+  ::selection {
+    background: rgba(37, 99, 235, 0.4);
+  }
+  :focus-visible {
+    outline: 2px solid rgba(56, 189, 248, 0.65);
+    outline-offset: 1px;
+  }
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-line-strong) transparent;
+  }
+  *::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  *::-webkit-scrollbar-thumb {
+    background: var(--color-line-strong);
+    border-radius: 8px;
+    border: 3px solid transparent;
+    background-clip: content-box;
+  }
+  *::-webkit-scrollbar-track {
+    background: transparent;
+  }
+}
+
+/* Soft cloud-blue backdrops */
+.cloud-backdrop {
+  background:
+    radial-gradient(900px 460px at 12% -8%, rgba(59, 130, 246, 0.24), transparent 60%),
+    radial-gradient(720px 400px at 95% 0%, rgba(56, 189, 248, 0.14), transparent 60%),
+    linear-gradient(180deg, #0a1f45 0%, #071733 55%, #06132b 100%);
+}
+
+.glass {
+  background: linear-gradient(180deg, rgba(19, 52, 104, 0.62), rgba(10, 29, 62, 0.72));
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(125, 180, 255, 0.16);
+}
+
+.glass-off .glass {
+  background: var(--color-surface);
+  backdrop-filter: none;
+}
+
+.card-lift {
+  transition:
+    transform 0.22s ease,
+    box-shadow 0.22s ease,
+    border-color 0.22s ease;
+}
+.card-lift:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-card);
+  border-color: rgba(125, 180, 255, 0.38);
+}
+
+.page-enter {
+  animation: page-enter 0.22s ease-out;
+}
+@keyframes page-enter {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.toast-enter {
+  animation: toast-enter 0.24s cubic-bezier(0.2, 0.9, 0.3, 1.2);
+}
+@keyframes toast-enter {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.skeleton {
+  background: linear-gradient(90deg, var(--color-surface) 25%, var(--color-elevated) 50%, var(--color-surface) 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.4s ease-in-out infinite;
+}
+@keyframes shimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card-lift,
+  .card-lift:hover,
+  button,
+  .page-enter,
+  .toast-enter,
+  .skeleton {
+    transition: none;
+    animation: none;
+    transform: none;
+  }
+}
