@@ -1,7 +1,7 @@
 {
   "store_name": "Cloudy Store",
   "catalogue_version": 1,
-  "updated_at": "2026-12-30T22:30:00Z",
+  "updated_at": "2026-12-30T23:46:36.410Z",
   "applications": [
     {
       "id": "cloudy-roblox",
@@ -22,9 +22,13 @@
       "min_windows": "10",
       "install_dir": null,
       "launch_exe": null,
-      "silent_args": ["/S"],
+      "silent_args": [
+        "/S"
+      ],
       "uninstaller": null,
-      "uninstall_args": ["/S"],
+      "uninstall_args": [
+        "/S"
+      ],
       "require_signature": false
     },
     {
@@ -46,9 +50,13 @@
       "min_windows": "10",
       "install_dir": null,
       "launch_exe": null,
-      "silent_args": ["/S"],
+      "silent_args": [
+        "/S"
+      ],
       "uninstaller": null,
-      "uninstall_args": ["/S"],
+      "uninstall_args": [
+        "/S"
+      ],
       "require_signature": false
     },
     {
@@ -70,9 +78,13 @@
       "min_windows": "10",
       "install_dir": null,
       "launch_exe": null,
-      "silent_args": ["/S"],
+      "silent_args": [
+        "/S"
+      ],
       "uninstaller": null,
-      "uninstall_args": ["/S"],
+      "uninstall_args": [
+        "/S"
+      ],
       "require_signature": false
     },
     {
@@ -84,7 +96,7 @@
       "thumbnail": "/images/wallpaper-engine.png",
       "download_url": "https://github.com/Mutyx-OF/cloudy-wallpaper-engine/releases/download/v0.1.0/Cloudy.Wallpaper.Engine_0.1.0_x64-setup.exe",
       "sha256": "5ce7674bdbd9565edf82a001078f4b5c4984b2ffbe0c34da948a423a0f9b85ae",
-      "changelog": "First public release: video and image wallpapers, Discover catalog, playlists, multi-monitor support.",
+      "changelog": "Cloudy Wallpaper Engine v0.1.0 for Windows 10/11 (x64).\n\nDownloads:\n- `Cloudy Wallpaper Engine_0.1.0_x64-setup.exe` - NSIS installer, 2.57 MiB\n\nWhat is in this release:\n- Video and image wallpapers behind the desktop icons, per-monitor hosts.\n- Discover page: browse and search the livewallpapers4free.com catalog (titles, text and tags), pick a download quality, download to Videos\\Cloudy Wallpapers and apply.\n- My Wallpapers, Playlists, Monitor settings, automatic rotation, tray, theme picker.\n- Frame pacing tuned for steady 60 fps playback.\n\nInstaller SHA-256: `5ce7674bdbd9565edf82a001078f4b5c4984b2ffbe0c34da948a423a0f9b85ae`",
       "enabled": true,
       "repository": "https://github.com/Mutyx-OF/cloudy-wallpaper-engine",
       "architecture": "x64",
@@ -94,9 +106,13 @@
       "min_windows": "10",
       "install_dir": "%LOCALAPPDATA%/Cloudy Wallpaper Engine",
       "launch_exe": "cloudy-wallpaper-engine.exe",
-      "silent_args": ["/S"],
+      "silent_args": [
+        "/S"
+      ],
       "uninstaller": "uninstall.exe",
-      "uninstall_args": ["/S"],
+      "uninstall_args": [
+        "/S"
+      ],
       "require_signature": false
     }
   ]
