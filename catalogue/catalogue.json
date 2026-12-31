@@ -1,7 +1,7 @@
 {
   "store_name": "Cloudy Store",
   "catalogue_version": 1,
-  "updated_at": "2026-12-30T23:46:36.410Z",
+  "updated_at": "2026-12-31T13:43:43.666Z",
   "applications": [
     {
       "id": "cloudy-roblox",
@@ -90,19 +90,19 @@
     {
       "id": "cloudy-wallpaper",
       "name": "Cloudy Wallpaper Engine",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "description": "Lightweight wallpaper engine for Windows with video and image wallpapers, Discover catalog, playlists and multi-monitor support.",
       "category": "Personalisation",
       "thumbnail": "/images/wallpaper-engine.png",
-      "download_url": "https://github.com/Mutyx-OF/cloudy-wallpaper-engine/releases/download/v0.1.0/Cloudy.Wallpaper.Engine_0.1.0_x64-setup.exe",
-      "sha256": "5ce7674bdbd9565edf82a001078f4b5c4984b2ffbe0c34da948a423a0f9b85ae",
-      "changelog": "Cloudy Wallpaper Engine v0.1.0 for Windows 10/11 (x64).\n\nDownloads:\n- `Cloudy Wallpaper Engine_0.1.0_x64-setup.exe` - NSIS installer, 2.57 MiB\n\nWhat is in this release:\n- Video and image wallpapers behind the desktop icons, per-monitor hosts.\n- Discover page: browse and search the livewallpapers4free.com catalog (titles, text and tags), pick a download quality, download to Videos\\Cloudy Wallpapers and apply.\n- My Wallpapers, Playlists, Monitor settings, automatic rotation, tray, theme picker.\n- Frame pacing tuned for steady 60 fps playback.\n\nInstaller SHA-256: `5ce7674bdbd9565edf82a001078f4b5c4984b2ffbe0c34da948a423a0f9b85ae`",
+      "download_url": "https://github.com/Mutyx-OF/cloudy-wallpaper-engine/releases/download/v0.1.1/cloudy-wallpaper-engine.exe",
+      "sha256": "8116359f0b7202833ff0f8af765c9edee6ce69b141831f8dac628e373918d593",
+      "changelog": "Cloudy Wallpaper Engine v0.1.1 for Windows 10/11 (x64).\n\nDownloads:\n- `Cloudy.Wallpaper.Engine_0.1.1_x64-setup.exe` - NSIS installer\n- `Cloudy.Wallpaper.Engine_0.1.1_x64-setup.exe.sig` - Tauri signature of the installer\n- `cloudy-wallpaper-engine.exe` - app executable\n- `cloudy-wallpaper-engine.exe.sig` - Tauri signature of the app executable\n\nWhat is new:\n- When Windows cannot decode a video, the app now reads the codec from the file header and shows a clear message. It names the codec (HEVC, AV1, VP9, VP8 or MPEG-4) and says what to install, or to use an H.264 video. Windows 'N' editions also get the Media Feature Pack hint. This replaces the raw error `Windows API call failed: No suitable transform was found ... (0xC00D5212)`.\n\nTo update:\n1. Close Cloudy Wallpaper Engine from the tray.\n2. Run the new 0.1.1 installer. Your library and settings stay.\n\nNotes:\n- The app and installer are signed with a Tauri signing key (`.sig` files). They are not Authenticode-signed with a Windows certificate, so SmartScreen may still show a warning.\n- Installer SHA-256: `eb5b957c2549d9c451387cffe48ff696d5862278028b8f7bfd9435de2e91bcc0`",
       "enabled": true,
       "repository": "https://github.com/Mutyx-OF/cloudy-wallpaper-engine",
       "architecture": "x64",
       "installer_type": "exe",
       "release_channel": "stable",
-      "size_bytes": 2692005,
+      "size_bytes": 7562240,
       "min_windows": "10",
       "install_dir": "%LOCALAPPDATA%/Cloudy Wallpaper Engine",
       "launch_exe": "cloudy-wallpaper-engine.exe",
